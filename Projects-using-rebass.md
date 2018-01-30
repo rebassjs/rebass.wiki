@@ -2,3 +2,4 @@
 - [lachlanjc.me](https://lachlanjc.glitch.me) - [source code](https://github.com/lachlanjc/site)
 - [lachlanjc.me/fossilfunded](https://github.com/lachlanjc/fossilfunded) - [source code](https://github.com/lachlanjc/fossilfunded)
 - [lachlanjc.me/nrafunded](https://lachlanjc.me/nrafunded) - [source code](https://github.com/lachlanjc/nrafunded)
+- [feathericons.com](https://feathericons.com) - [source code](https://github.com/feathericons/feathericons.com)
